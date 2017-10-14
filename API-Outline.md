@@ -3,8 +3,9 @@
 ***
 
 ## Authentication
-### Initial login
-The initial login should be sent with a message ID of `auth-init`.
+### Initial login (`auth-init`)
+#### Description
+The initial request used to login to the API for the first time and gain access to a usable token.
 
 #### Request
 
